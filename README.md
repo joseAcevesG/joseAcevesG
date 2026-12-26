@@ -17,7 +17,7 @@ Routa is a TypeScript framework that uses one route definition for handler types
 
 - **Quiz Factory** (private) turns uploaded documents into practice quizzes. I’m building it so learners can pick up where they left off and compare scores and completion times across attempts.
 - **[VideoFlow](https://github.com/joseAcevesG/videoFlow)** pairs timestamped notes with searchable video transcripts. It generates chapter outlines, flashcards and quizzes from lectures.
-- **[Phishing Mail Detector](https://github.com/joseAcevesG/phishingMailAI)** analyzes uploaded email files with GPT-4o to flag possible phishing attempts.
+- **[Phishing Mail Detector](https://github.com/joseAcevesG/phishingMailAI)** analyzes uploaded email files with GPT-4o mini to flag possible phishing attempts.
 
 ## Tools I use in my own work
 
