@@ -1,31 +1,26 @@
-# Hi there, I'm Jose Aceves 👋
+# Jose Carlos Aceves Gonzalez
 
-Welcome to my GitHub profile! I'm a passionate software developer focused on building scalable applications and solving complex challenges. I love learning new technologies, crafting user-friendly front-end experiences, and architecting reliable backend systems. Whether it's a side project or a team-based collaboration, I'm always excited to create software that makes an impact.
+I’m an **AI Solutions Engineer at Intel**. I build tools that help hardware validation teams run diagnostics with AI agents. I also work on how agents get permission to act on someone’s behalf and how engineers trace what happened afterward.
 
-## 🔧 Technologies & Tools
-- **Languages:** Python, JavaScript, TypeScript, SQL  
-- **Frameworks:** Angular, Node.js  
-- **Databases:** MySQL, MongoDB  
-- **Tools & Platforms:**  
-  - **Version Control & CI/CD:** Git, GitHub Actions  
-  - **Containerization:** Docker  
-  - **Cloud Providers:** AWS, Azure  
+Outside work, I build developer tools and AI applications for learning. I work mostly in TypeScript and Python.
 
-## 🚀 Featured Projects
-### [Purple 2048](https://github.com/joseAcevesG/Purple_2048)  
-A modern reimagining of the classic 2048 game with a fresh design and additional features, including support for saving up to 5 different games. Fully responsive for desktop and mobile devices.
+## Open source
 
-### [ITCOIN - ITESO Cryptocurrency](https://github.com/Salvador025/Crypto)  
-Developed a cryptocurrency for ITESO from scratch, including blockchain implementation and digital wallet features.
+### [Routa](https://github.com/Routa-ts/Routa)
 
-### [InfinityBoards Backend](https://github.com/Salvador025/ProyectoFServs)  
-Backend for an innovative virtual board game platform, allowing users to create, customize, and play their favorite board games online.
+Routa is a TypeScript framework that uses one route definition for handler types, runtime validation and OpenAPI documentation. Two problems I’ve worked on:
 
-## 📈 GitHub Stats
-![Jose's GitHub stats](https://github-readme-stats.vercel.app/api?username=joseAcevesG&show_icons=true&theme=radical)
+- [Graceful shutdown](https://github.com/Routa-ts/Routa/pull/256): how to let in-flight requests finish without making a deployment wait indefinitely.
+- [Authorization policies](https://github.com/Routa-ts/Routa/pull/264): how to let a route check permissions using the application’s own services.
 
-## 📫 Get in Touch
-- [LinkedIn](https://www.linkedin.com/in/jose-carlos-aceves-gonzalez/)
+## AI applications
 
-## ⚡ Fun Fact
-When I'm not coding, I'm either exploring new tech ideas, working on personal projects, or enjoying a good board game session.
+- **Quiz Factory** (private) turns uploaded documents into practice quizzes. I’m building it so learners can pick up where they left off and compare scores and completion times across attempts.
+- **[VideoFlow](https://github.com/joseAcevesG/videoFlow)** pairs timestamped notes with searchable video transcripts. It generates chapter outlines, flashcards and quizzes from lectures.
+- **[Phishing Mail Detector](https://github.com/joseAcevesG/phishingMailAI)** analyzes uploaded email files with GPT-4o to flag possible phishing attempts.
+
+## Tools I use in my own work
+
+I built a private preview tool so I can open an HTML page produced by a coding agent and share just that page when I choose. I also maintain a collection of reusable agent skills so I can bring the same workflows to a new project or machine.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/jose-carlos-aceves-gonzalez/)
