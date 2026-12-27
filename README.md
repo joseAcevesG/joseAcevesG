@@ -15,12 +15,10 @@ Recent work:
 
 ## AI applications
 
-- **Quiz Factory** (private) turns uploaded documents into practice quizzes. I’m building it so learners can pick up where they left off and compare scores and completion times across attempts.
 - **[VideoFlow](https://github.com/joseAcevesG/videoFlow)** pairs timestamped notes with lecture transcripts. Gemini generates chapter outlines and practice questions up to the current playback position.
 - **[Phishing Mail Detector](https://github.com/joseAcevesG/phishingMailAI)** analyzes uploaded email files with GPT-4o mini to flag possible phishing attempts.
+- **Quiz Factory** (private) turns uploaded documents into practice quizzes. Learners can resume unfinished quizzes and compare scores and completion times across attempts.
 
-## Tools I use in my own work
-
-I built a private preview tool so I can open an HTML page produced by a coding agent and share just that page when I choose. I also maintain a collection of reusable agent skills so I can bring the same workflows to a new project or machine.
+I also keep private tools for my own work with coding agents, including a preview tool for sharing agent-generated HTML pages and a set of reusable agent skills.
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/jose-carlos-aceves-gonzalez/)
